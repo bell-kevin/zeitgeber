@@ -2,7 +2,7 @@
   "name": "zeitgeber",
   "short_name": "zeitgeber",
   "description": "Circadian schedule planner — beat jet lag with light, not luck.",
-  "start_url": "/",
+  "start_url": ".",
   "display": "standalone",
   "background_color": "#12152b",
   "theme_color": "#12152b",
