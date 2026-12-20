@@ -2,7 +2,7 @@
   "name": "zeitgeber",
   "private": true,
   "version": "1.0.0",
-  "description": "Circadian schedule planner \u2014 beat jet lag and shift your sleep with light, not luck. Fully client-side, no accounts, no servers.",
+  "description": "Circadian schedule planner — beat jet lag and shift your sleep with light, not luck. Fully client-side, no accounts, no servers.",
   "license": "AGPL-3.0-or-later",
   "type": "module",
   "repository": {
@@ -21,7 +21,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
     "tsx": "^4.23.16",
