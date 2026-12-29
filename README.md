@@ -2,7 +2,7 @@
 
 # zeitgeber
 
-https://sleeplight.org
+https://bell-kevin.github.io/zeitgeber/
 
 *retune your body clock with light, not luck*
 
